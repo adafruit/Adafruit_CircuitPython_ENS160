@@ -94,7 +94,7 @@ class ENS160:
     _new_GPR_available = ROBit(_ENS160_REG_STATUS, 0)
     _new_data_available = ROBit(_ENS160_REG_STATUS, 1)
     data_validity = ROBits(2, _ENS160_REG_STATUS, 2)
-    AQI = ROBits(2, _ENS160_REG_AQI, 0)
+    AQI = ROBits(3, _ENS160_REG_AQI, 0)
     TVOC = ROUnaryStruct(_ENS160_REG_TVOC, "<H")
     eCO2 = ROUnaryStruct(_ENS160_REG_ECO2, "<H")
 
